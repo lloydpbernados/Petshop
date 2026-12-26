@@ -603,12 +603,6 @@ const CATALOG = {!! json_encode($catalog) !!};
 <span class="item-icon">📦</span>
 <span>Track Order</span>
 </a>
-<div class="user-dropdown-divider"></div>
-<button type="button" class="user-dropdown-item" onclick="window.location.href='{{ route('shop.3d') }}'">
-<span class="item-icon">🎨</span>
-<span>3D Habitat Builder</span>
-</button>
-<div class="user-dropdown-divider"></div>
 <button type="button" class="user-dropdown-item" onclick="window.location.href='{{ route('shop.orders') }}'">
 <span class="item-icon">📜</span>
 <span>Order History</span>
@@ -640,11 +634,6 @@ const CATALOG = {!! json_encode($catalog) !!};
 <span class="item-icon">📦</span>
 <span>Track Order</span>
 </a>
-<div class="guest-dropdown-divider"></div>
-<button type="button" class="guest-dropdown-item" id="open3DCustomizer">
-<span class="item-icon">🎨</span>
-<span>3D Habitat Builder</span>
-</button>
 </div>
 </div>
 @endauth

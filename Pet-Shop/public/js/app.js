@@ -87,6 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
         el.addEventListener("click", () => {
             mobileMenu.classList.remove("open");
             hamburger?.classList.remove("is-open");
+            hamburger?.setAttribute("aria-expanded", "false");
         });
     });
 

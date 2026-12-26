@@ -179,7 +179,7 @@
 </div>
 
 {{-- Toast --}}
-<div id="toast" class="fixed bottom-6 right-6 z-[200] px-5 py-3.5 rounded-2xl shadow-xl font-bold text-sm flex items-center gap-2 opacity-0 translate-y-4 pointer-events-none transition-all duration-300"></div>
+<div id="toast" class="fixed bottom-6 right-6 z-200 px-5 py-3.5 rounded-2xl shadow-xl font-bold text-sm flex items-center gap-2 opacity-0 translate-y-4 pointer-events-none transition-all duration-300"></div>
 
 {{-- Hidden print frame --}}
 <iframe id="printFrame" style="display:none; position:fixed; inset:0; width:100%; height:100%;"></iframe>
